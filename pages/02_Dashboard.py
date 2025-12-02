@@ -517,6 +517,7 @@ def render_gradewise_mnm_rl_section(data=None):
             for col in numeric_cols:
                 display_df[col] = display_df[col].apply(lambda x: f"{x:.2f}" if isinstance(x, (int, float)) else x)
             
+
             header_style = [{
                 'selector': 'th',
                 'props': [

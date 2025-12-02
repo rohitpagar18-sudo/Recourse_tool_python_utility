@@ -553,8 +553,9 @@ else:
             sheet_tabs = st.tabs(sheet_names)
             for idx, sheet_name in enumerate(sheet_names):
                 with sheet_tabs[idx]:
-                    df = sheet_data[sheet_name]
+                    df = sheet_data[sheet_name]                    
                     st.dataframe(df.reset_index(drop=True), use_container_width=True)
+
                     col1, col2, col3 = st.columns(3)
                     with col1:
                         st.metric("Rows", len(df))

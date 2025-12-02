@@ -7,14 +7,14 @@
         0.0
     ],
     "automation_array": [
-        0,
-        0.0,
-        0.0
+        4,
+        34.0,
+        0.24
     ],
     "automation_agent_array": [
-        0,
-        0.0,
-        0.0
+        1,
+        2.0,
+        0.01
     ],
     "left_shift_array": [
         5,

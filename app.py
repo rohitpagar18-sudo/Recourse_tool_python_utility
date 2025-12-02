@@ -460,12 +460,28 @@ with col3:
 st.markdown('<div class="divider-premium"></div>', unsafe_allow_html=True)
 
 # Call to Action
-st.markdown("""
-<div style="background: linear-gradient(135deg, #0066cc 0%, #00a8e8 100%); padding: 30px; border-radius: 10px; text-align: center; color: white; margin: 20px 0;">
-    <h2 style="margin: 0; color: white;">Ready to optimize your resource allocation?</h2>
-    <p style="margin: 10px 0; font-size: 16px;">Click <b>Home</b> in the sidebar to get started</p>
-</div>
-""", unsafe_allow_html=True)
+# st.markdown("""
+# <div style="background: linear-gradient(135deg, #0066cc 0%, #00a8e8 100%); padding: 30px; border-radius: 10px; text-align: center; color: white; margin: 20px 0;">
+#     <h2 style="margin: 0; color: white;">Ready to optimize your resource allocation?</h2>
+#     <p style="margin: 10px 0; font-size: 16px;">Click <b>Home</b> in the sidebar to get started</p>
+# </div>
+# """, unsafe_allow_html=True)
+
+
+st.markdown(
+    """
+    <div style="background: linear-gradient(135deg, #0066cc 0%, #00a8e8 100%);
+                padding: 30px; border-radius: 10px; text-align: center; color: white; margin: 20px 0;">
+        <h2 style="margin: 0; color: white;">Ready to optimize your resource allocation?</h2>
+        <p style="margin: 10px 0; font-size: 16px;">
+            Click http://localhost:8501/Home
+            Home</a> in the sidebar to get started
+        </p>
+    </div>
+    """,
+    unsafe_allow_html=True
+)
+
 
 # Footer
 st.markdown("""
