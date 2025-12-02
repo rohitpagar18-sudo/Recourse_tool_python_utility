@@ -1,0 +1,24 @@
+{
+    "total_count_ofL1.5": 36,
+    "total_count_ofL2": 9,
+    "elimination_array": [
+        0,
+        0.0,
+        0.0
+    ],
+    "automation_array": [
+        0,
+        0.0,
+        0.0
+    ],
+    "automation_agent_array": [
+        0,
+        0.0,
+        0.0
+    ],
+    "left_shift_array": [
+        5,
+        36.0,
+        0.26
+    ]
+}
